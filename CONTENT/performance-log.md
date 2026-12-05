@@ -155,6 +155,63 @@ The English gold thread (row 1) was posted into this feed before the campaign wa
 - Reply counts may include the owner's own replies.
 - The Sun 22 Nov 5pm post went out with text edited in Zernio by the owner; its numbers are counted under the campaign slot it used.
 
+## Week ending Sat 5 Dec 2026 — 60 Rules campaign, Threads
+
+**Recorded:** Sat 5 Dec 2026, 3:22pm MYT (weekly scheduled task)
+**Source:** Zernio analytics for `themarketdoctrine88`, synced 5 Dec 2026 07:18 UTC (3:18pm MYT). Read one day at a time: the date-range listing returned an older cached copy (04:15 UTC). Read only. Counts only; no commenter names, handles or comment text.
+**Window:** posts published Sat 28 Nov 3:18pm MYT to Sat 5 Dec 3:18pm MYT. Counts are cumulative at sync time (see Age).
+
+| Campaign posts | Views | Likes | Replies | Shares | Reposts |
+|---|---|---|---|---|---|
+| 21 | 3,856 | 45 | 9 | 1 | 0 |
+
+| Posted (MYT) | Post | Age | Views | Likes | Replies | Shares | Reposts | Link |
+|---|---|---|---|---|---|---|---|---|
+| Sat 28 Nov 9pm | Halfway, day 30 eve (text edited by the owner) | 6.8 d | 32 | 0 | 0 | 0 | 0 | https://www.threads.com/@themarketdoctrine88/post/DgSUPmMgpYS |
+| Sun 29 Nov 8:30am | Rule #30 — write the plan before the session | 6.3 d | 77 | 0 | 0 | 0 | 0 | https://www.threads.com/@themarketdoctrine88/post/DgTjA3HjDHv |
+| Sun 29 Nov 12:30pm | Question — hardest rule so far | 6.1 d | 149 | 2 | 0 | 0 | 0 | https://www.threads.com/@themarketdoctrine88/post/DgT-m0sgo9P |
+| Sun 29 Nov 5pm | Day 30 — community, Live Trades (text edited by the owner) | 5.9 d | 65 | 1 | 0 | 0 | 0 | https://www.threads.com/@themarketdoctrine88/post/DgUdd1GDn-d |
+| Mon 30 Nov 8:30am | Rule #31 — lot does not rise after wins | 5.3 d | 84 | 1 | 0 | 0 | 0 | https://www.threads.com/@themarketdoctrine88/post/DgWH3ZEClr7 |
+| Mon 30 Nov 12:30pm | Question — one rule you would add | 5.1 d | 50 | 2 | 0 | 0 | 0 | https://www.threads.com/@themarketdoctrine88/post/DgWjcC7DBv2 |
+| Mon 30 Nov 9pm | New month — same strategy, same rules | 4.8 d | 155 | 1 | 0 | 0 | 0 | https://www.threads.com/@themarketdoctrine88/post/DgXdoPsjbQ_ |
+| Tue 1 Dec 8:30am | Rule #32 — two screenshots per trade | 4.3 d | 106 | 3 | 0 | 0 | 0 | https://www.threads.com/@themarketdoctrine88/post/DgYslj3Clcv |
+| Tue 1 Dec 12:30pm | Question — where you keep your journal | 4.1 d | 276 | 0 | 1 | 0 | 0 | https://www.threads.com/@themarketdoctrine88/post/DgZIFH6CMHw |
+| Tue 1 Dec 9pm | Win rate without R | 3.8 d | 170 | 2 | 0 | 0 | 0 | https://www.threads.com/@themarketdoctrine88/post/DgaCbM2CuQq |
+| Wed 2 Dec 8:30am | Rule #33 — label every loss | 3.3 d | 108 | 0 | 0 | 0 | 0 | https://www.threads.com/@themarketdoctrine88/post/DgbRYp5CK1Y |
+| Wed 2 Dec 12:30pm | Question — first thing after a stop-loss | 3.1 d | 759 | 9 | 6 | 0 | 0 | https://www.threads.com/@themarketdoctrine88/post/Dgbs3NdiGsd |
+| Wed 2 Dec 9pm | Community invitation (text edited by the owner) | 2.8 d | 124 | 3 | 0 | 0 | 0 | https://www.threads.com/@themarketdoctrine88/post/DgcnTLIDMG_ |
+| Thu 3 Dec 8:30am | Rule #34 — entries only from your own plan | 2.3 d | 130 | 3 | 2 | 0 | 0 | https://www.threads.com/@themarketdoctrine88/post/Dgd2Ny9jHht |
+| Thu 3 Dec 12:30pm | Question — why your last entry | 2.1 d | 97 | 1 | 0 | 0 | 0 | https://www.threads.com/@themarketdoctrine88/post/DgeRo9cirfb |
+| Thu 3 Dec 9pm | NFP explainer | 42 h | 568 | 8 | 0 | 1 | 0 | https://www.threads.com/@themarketdoctrine88/post/DgfMAyBjE00 |
+| Fri 4 Dec 8:30am | Rule #35 — one market until you know it | 31 h | 122 | 0 | 0 | 0 | 0 | https://www.threads.com/@themarketdoctrine88/post/Dgga-bbCgRL |
+| Fri 4 Dec 12:30pm | Question — NFP plan written? | 27 h | 463 | 4 | 0 | 0 | 0 | https://www.threads.com/@themarketdoctrine88/post/Dgg2cbRiEpJ |
+| Fri 4 Dec 9pm | NFP protocol (Rule #7) | 18 h | 62 | 2 | 0 | 0 | 0 | https://www.threads.com/@themarketdoctrine88/post/Dghw6EtAOau |
+| Sat 5 Dec 8:30am | Rule #36 — compare with your own journal | 7 h | 114 | 2 | 0 | 0 | 0 | https://www.threads.com/@themarketdoctrine88/post/Dgi_xZCiJKP |
+| Sat 5 Dec 12:30pm | Question — one thing better this week | 3 h | 145 | 1 | 0 | 0 | 0 | https://www.threads.com/@themarketdoctrine88/post/DgjbSOqiH4K |
+
+**Average views by slot**, campaign posts at least 48 hours old at sync:
+
+| Slot | Posts | Average views | Week before |
+|---|---|---|---|
+| 8:30am | 5 | 101 | 206 |
+| 12:30pm | 5 | 266 | 257 |
+| 5pm | 1 | 65 | 354 |
+| 9pm | 4 | 120 | 203 |
+
+**Owner's own posts in the window:** none with text. One item with no text and 0 views (Sat 28 Nov, 3:25pm), likely a reply or repost.
+
+**Update on last week's two youngest posts:**
+
+- Rule #29 (Sat 28 Nov, 8:30am): 343 views, 10 likes, 10 replies, 1 share (Zernio update 4 Dec 23:46 UTC), against 219 views, 4 likes and 5 replies at 7 hours.
+- Question (Sat 28 Nov, 12:30pm): 322 views, 3 likes, 10 replies (update 5 Dec 04:15 UTC), against 172 views, 1 like and 2 replies at 3 hours.
+
+**Notes:**
+
+- Reply counts may include the owner's own replies.
+- Three posts went out with text edited in Zernio by the owner on 25 Nov (Sat 28 Nov 9pm, Sun 29 Nov 5pm, Wed 2 Dec 9pm). The edits replaced mentions of the Sunday webinar with Live Trades. Their numbers are counted under the campaign slots they used.
+- Sun 29 Nov 5pm was a community post instead of the usual webinar post, so the 5pm average is not like for like with the week before.
+
+
 ## Distribution setup (as of 2026-11-14)
 
 | Channel | Connected to Zernio | How it gets posted |
